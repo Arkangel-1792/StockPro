@@ -19,7 +19,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-
+// Pantalla de ingreso del operario
 @Composable
 fun LoginScreen(
     onIngresar: (String) -> Unit
