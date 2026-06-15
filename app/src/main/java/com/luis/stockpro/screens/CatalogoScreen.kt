@@ -12,6 +12,7 @@ import androidx.compose.ui.unit.dp
 import com.luis.stockpro.model.Producto
 import com.luis.stockpro.viewmodel.StockViewModel
 
+// Pantalla principal de catálogo de inventario
 @Composable
 fun CatalogoScreen(
     nombreOperario: String,
