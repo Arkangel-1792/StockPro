@@ -11,6 +11,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.luis.stockpro.viewmodel.StockViewModel
 
+// Reporte financiero del inventario
 @Composable
 fun ReporteScreen(
     viewModel: StockViewModel,

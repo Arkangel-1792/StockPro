@@ -8,6 +8,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.luis.stockpro.viewmodel.StockViewModel
 
+// Pantalla para actualización de stock
 @Composable
 fun EditarScreen(
     productoId: Int,
