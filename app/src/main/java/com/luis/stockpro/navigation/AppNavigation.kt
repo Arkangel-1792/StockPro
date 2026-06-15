@@ -13,6 +13,7 @@ import com.luis.stockpro.screens.LoginScreen
 import com.luis.stockpro.screens.ReporteScreen
 import com.luis.stockpro.viewmodel.StockViewModel
 
+// Navegación principal de la aplicación
 @Composable
 fun AppNavigation() {
     val navController = rememberNavController()
