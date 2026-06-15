@@ -5,7 +5,7 @@ import androidx.lifecycle.ViewModel
 import com.luis.stockpro.model.Producto
 
 class StockViewModel : ViewModel() {
-
+    // Lista inicial de productos del inventario
     val productos = mutableStateListOf(
         Producto(1, "Filtro de aceite", "Filtro para mantenimiento preventivo de motor", 12.50, 10),
         Producto(2, "Aceite 15W40", "Galón de aceite para motores diésel", 28.75, 4),
